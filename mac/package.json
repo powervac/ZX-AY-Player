@@ -1,0 +1,14 @@
+{
+  "name": "zx-ay-player",
+  "productName": "ZX AY Player",
+  "version": "1.0.0",
+  "description": "ZX Spectrum / Atari AY chiptune player and MP3 exporter",
+  "main": "main.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

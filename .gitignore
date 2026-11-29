@@ -1,0 +1,15 @@
+# build output and downloads
+/pt2player.html
+/dist/
+/mac/dist/
+/mac/pt2player.html
+/mac/node_modules/
+/mac/package-lock.json
+/win/bin/
+/win/obj/
+# local material that is not ours to publish (test music, reference sources, snapshots)
+/samples/
+/ref/
+*.raw
+*.sna
+nul
